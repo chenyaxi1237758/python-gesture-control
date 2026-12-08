@@ -1,0 +1,9 @@
+# 直接依赖（推荐 Python 3.11）
+# 说明：MediaPipe 0.10.21 的包元数据还会声明 jax/jaxlib，但 Hands 模块并不使用，
+#       而且 jax 会与 numpy<2 产生耗时的依赖回溯。完整可复现安装请使用
+#       install.bat（内部使用 requirements-lock.txt + --no-deps）。
+mediapipe==0.10.21
+opencv-contrib-python==4.11.0.86
+numpy==1.26.4
+PyAutoGUI==0.9.54
+matplotlib==3.9.2

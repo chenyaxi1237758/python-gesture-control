@@ -1,0 +1,113 @@
+[43888:45404:1204/124805.226:WARNING:t_skinfilemap.cpp(61)] SGRenderLog:CheckUpdate newMem.OpenMem failed, szNewMem:Local\sgime_skin.v9.filemap.sogouime err:系统错误2: 系统找不到指定的文件。  
+打开Filemap失败: Local\sgime_skin.v9.filemap.sogouime6125e1e0927
+[43888:45404:1204/124805.226:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:1
+[43888:45404:1204/124805.226:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:9
+[43888:45404:1204/124805.253:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.Dpi192.v9.filemap.sogouime
+[43888:45404:1204/124805.253:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:9
+[43888:45404:1204/124805.254:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:9
+[43888:45404:1204/124836.125:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.Dpi192.v10.filemap.sogouime
+[43888:45404:1204/124836.125:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:1
+[43888:45404:1204/124836.125:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:10
+[43888:45404:1204/124836.137:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.Dpi192.v10.filemap.sogouime
+[43888:45404:1204/124836.138:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:10
+[43888:45404:1204/124836.138:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:10
+[43888:45404:1204/124836.147:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.Dpi192.v10.filemap.sogouime
+[43888:45404:1204/124836.147:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:10
+[43888:45404:1204/124836.147:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:10
+[34460:45096:1204/124923.248:WARNING:t_skinfilemap.cpp(61)] SGRenderLog:CheckUpdate newMem.OpenMem failed, szNewMem:Local\sgime_skin.v10.filemap.sogouime err:系统错误2: 系统找不到指定的文件。  
+打开Filemap失败: Local\sgime_skin.v10.filemap.sogouime6125e1e0927
+[34460:45096:1204/124923.248:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:1
+[34460:45096:1204/124923.248:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:10
+[34460:45096:1204/124923.274:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.Dpi192.v10.filemap.sogouime
+[34460:45096:1204/124923.275:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:10
+[34460:45096:1204/124923.275:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:10
+[34460:45096:1204/124934.674:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.Dpi192.v10.filemap.sogouime
+[34460:45096:1204/124934.674:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:1
+[34460:45096:1204/124934.674:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:10
+[34460:45096:1204/124934.698:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.Dpi192.v10.filemap.sogouime
+[34460:45096:1204/124934.698:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:10
+[34460:45096:1204/124934.698:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:10
+[34460:45096:1204/124934.712:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.Dpi192.v10.filemap.sogouime
+[34460:45096:1204/124934.712:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:10
+[34460:45096:1204/124934.712:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:10
+[34460:45096:1204/124937.938:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.Dpi192.v10.filemap.sogouime
+[34460:45096:1204/124937.938:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:1
+[34460:45096:1204/124937.938:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:10
+[34460:45096:1204/124937.962:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.Dpi192.v10.filemap.sogouime
+[34460:45096:1204/124937.963:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:10
+[34460:45096:1204/124937.963:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:10
+[34460:45096:1204/124937.975:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.Dpi192.v10.filemap.sogouime
+[34460:45096:1204/124937.975:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:10
+[34460:45096:1204/124937.975:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:10
+[32840:46532:1204/124948.319:WARNING:t_skinfilemap.cpp(61)] SGRenderLog:CheckUpdate newMem.OpenMem failed, szNewMem:Local\sgime_skin.v10.filemap.sogouime err:系统错误2: 系统找不到指定的文件。  
+打开Filemap失败: Local\sgime_skin.v10.filemap.sogouime6125e1e0927
+[32840:46532:1204/124948.319:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:1
+[32840:46532:1204/124948.319:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:10
+[32840:46532:1204/124948.341:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.Dpi192.v10.filemap.sogouime
+[32840:46532:1204/124948.341:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:10
+[32840:46532:1204/124948.341:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:10
+[34460:45096:1204/124958.789:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.Dpi192.v10.filemap.sogouime
+[34460:45096:1204/124958.789:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:1
+[34460:45096:1204/124958.789:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:10
+[34460:45096:1204/124958.819:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.Dpi192.v10.filemap.sogouime
+[34460:45096:1204/124958.819:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:10
+[34460:45096:1204/124958.819:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:10
+[34460:45096:1204/124958.839:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.Dpi192.v10.filemap.sogouime
+[34460:45096:1204/124958.839:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:10
+[34460:45096:1204/124958.839:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:10
+[8920:42256:1204/125142.694:WARNING:t_skinfilemap.cpp(61)] SGRenderLog:CheckUpdate newMem.OpenMem failed, szNewMem:Local\sgime_skin.v10.filemap.sogouime err:系统错误2: 系统找不到指定的文件。  
+打开Filemap失败: Local\sgime_skin.v10.filemap.sogouime6125e1e0927
+[8920:42256:1204/125142.694:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:1
+[8920:42256:1204/125142.694:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:10
+[8920:42256:1204/125142.718:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.Dpi192.v10.filemap.sogouime
+[8920:42256:1204/125142.718:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:10
+[8920:42256:1204/125142.718:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:10
+[39620:28268:1204/125224.366:WARNING:t_skinfilemap.cpp(61)] SGRenderLog:CheckUpdate newMem.OpenMem failed, szNewMem:Local\sgime_skin.v10.filemap.sogouime err:系统错误2: 系统找不到指定的文件。  
+打开Filemap失败: Local\sgime_skin.v10.filemap.sogouime6125e1e0927
+[39620:28268:1204/125224.366:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:1
+[39620:28268:1204/125224.366:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:10
+[39620:28268:1204/125224.392:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.Dpi192.v10.filemap.sogouime
+[39620:28268:1204/125224.392:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:10
+[39620:28268:1204/125224.392:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:10
+[47960:25996:1204/130201.931:WARNING:t_skinfilemap.cpp(61)] SGRenderLog:CheckUpdate newMem.OpenMem failed, szNewMem:Local\sgime_skin.v10.filemap.sogouime err:系统错误2: 系统找不到指定的文件。  
+打开Filemap失败: Local\sgime_skin.v10.filemap.sogouime6125e1e0927
+[47960:25996:1204/130201.931:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:1
+[47960:25996:1204/130201.931:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:10
+[47960:25996:1204/130201.955:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.Dpi192.v10.filemap.sogouime
+[47960:25996:1204/130201.955:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:10
+[47960:25996:1204/130201.955:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:10
+[5720:16312:1204/130339.297:WARNING:t_skinfilemap.cpp(61)] SGRenderLog:CheckUpdate newMem.OpenMem failed, szNewMem:Local\sgime_skin.v11.filemap.sogouime err:系统错误2: 系统找不到指定的文件。  
+打开Filemap失败: Local\sgime_skin.v11.filemap.sogouime6125e1e0927
+[5720:16312:1204/130339.297:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:1
+[5720:16312:1204/130339.297:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:11
+[5720:16312:1204/130339.321:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.Dpi192.v11.filemap.sogouime
+[5720:16312:1204/130339.321:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:11
+[5720:16312:1204/130339.321:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:11
+[23664:39032:1204/130714.338:WARNING:t_skinfilemap.cpp(61)] SGRenderLog:CheckUpdate newMem.OpenMem failed, szNewMem:Local\sgime_skin.v11.filemap.sogouime err:系统错误2: 系统找不到指定的文件。  
+打开Filemap失败: Local\sgime_skin.v11.filemap.sogouime6125e1e0927
+[23664:39032:1204/130714.338:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:1
+[23664:39032:1204/130714.338:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:11
+[23664:39032:1204/130714.360:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.Dpi192.v11.filemap.sogouime
+[23664:39032:1204/130714.360:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:11
+[23664:39032:1204/130714.360:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:11
+[36760:11536:1204/131022.074:WARNING:t_skinfilemap.cpp(61)] SGRenderLog:CheckUpdate newMem.OpenMem failed, szNewMem:Local\sgime_skin.v12.filemap.sogouime err:系统错误2: 系统找不到指定的文件。  
+打开Filemap失败: Local\sgime_skin.v12.filemap.sogouime6125e1e0927
+[36760:11536:1204/131022.074:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:1
+[36760:11536:1204/131022.074:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:12
+[36760:11536:1204/131022.097:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.Dpi192.v12.filemap.sogouime
+[36760:11536:1204/131022.097:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:12
+[36760:11536:1204/131022.097:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:12
+[6108:32968:1204/131511.093:WARNING:t_skinfilemap.cpp(61)] SGRenderLog:CheckUpdate newMem.OpenMem failed, szNewMem:Local\sgime_skin.v12.filemap.sogouime err:系统错误2: 系统找不到指定的文件。  
+打开Filemap失败: Local\sgime_skin.v12.filemap.sogouime6125e1e0927
+[6108:32968:1204/131511.094:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:1
+[6108:32968:1204/131511.094:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:12
+[6108:32968:1204/131511.119:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.Dpi192.v12.filemap.sogouime
+[6108:32968:1204/131511.119:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:12
+[6108:32968:1204/131511.119:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:12
+[33100:45460:1206/162247.379:WARNING:t_skinfilemap.cpp(61)] SGRenderLog:CheckUpdate newMem.OpenMem failed, szNewMem:Local\sgime_skin.v4.filemap.sogouime err:系统错误2: 系统找不到指定的文件。  
+打开Filemap失败: Local\sgime_skin.v4.filemap.sogouime6125e1e0927
+[33100:45460:1206/162247.379:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:1
+[33100:45460:1206/162247.379:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:4
+[33100:45460:1206/162247.406:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.Dpi192.v4.filemap.sogouime
+[33100:45460:1206/162247.406:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:4
+[33100:45460:1206/162247.406:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:4

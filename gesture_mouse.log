@@ -1,0 +1,439 @@
+
+===== 2026-12-04 12:47:56 =====
+摄像头 0 已打开：960x540
+屏幕分辨率：2880x1920
+[SELFTEST] before=Point(x=1262, y=410) target=(1282, 430) after=Point(x=1455, y=578)
+[SELFTEST] 警告：Windows 拒绝鼠标注入，光标不会移动
+
+============================================================
+手势虚拟鼠标已启动
+  食指指尖移动        -> 移动鼠标
+  拇指 + 食指捏合      -> 左键单击
+  拇指 + 中指捏合      -> 右键单击
+  食指 + 中指上下滑动  -> 滚轮（此时光标冻结）
+  q / Esc             -> 退出
+  紧急停止：把鼠标猛甩到屏幕左上角（PyAutoGUI FAILSAFE）
+  隐藏预览/后台运行：双击 run_hidden.bat
+  最小化/恢复摄像头预览：Ctrl+Alt+M
+  预览窗口鼠标穿透：可以直接点击窗口后面的应用
+============================================================
+提示：点击会发送到“鼠标指针所在的窗口”。测试时请先把指针
+      移出摄像头预览窗口，并指向开始菜单、记事本或文件图标。
+
+[!] 鼠标注入自检未通过：程序仍会尝试控制鼠标；
+    如果光标完全不动，请右键桌面快捷方式，选择“以管理员身份运行”。
+
+
+===== 2026-12-04 12:48:02 =====
+[INFO] 摄像头预览已开启鼠标穿透
+[WARN] Win32 SetCursorPos 仍然失败，Windows 拒绝了鼠标控制
+摄像头 0 已打开：960x540
+[CLICK] LEFT at (1381, 887)
+屏幕分辨率：2880x1920
+[SELFTEST] before=Point(x=1381, y=887) target=(1401, 907) after=Point(x=1381, y=887)
+[SELFTEST] 警告：Windows 拒绝鼠标注入，光标不会移动
+
+============================================================
+手势虚拟鼠标已启动
+  食指指尖移动        -> 移动鼠标
+  拇指 + 食指捏合      -> 左键单击
+  拇指 + 中指捏合      -> 右键单击
+  食指 + 中指上下滑动  -> 滚轮（此时光标冻结）
+  q / Esc             -> 退出
+  紧急停止：把鼠标猛甩到屏幕左上角（PyAutoGUI FAILSAFE）
+  隐藏预览/后台运行：双击 run_hidden.bat
+  最小化/恢复摄像头预览：Ctrl+Alt+M
+  预览窗口鼠标穿透：可以直接点击窗口后面的应用
+============================================================
+提示：点击会发送到“鼠标指针所在的窗口”。测试时请先把指针
+      移出摄像头预览窗口，并指向开始菜单、记事本或文件图标。
+
+[!] 鼠标注入自检未通过：程序仍会尝试控制鼠标；
+    如果光标完全不动，请右键桌面快捷方式，选择“以管理员身份运行”。
+
+[INFO] 摄像头预览已开启鼠标穿透
+[CLICK] LEFT at (697, 1023)
+预览已最小化：已跳过显示刷新，识别和鼠标控制继续运行
+[STATUS] hand=NO  mode=NO HAND      cursor=(1785, 1513) L=0.00 R=0.00 fps=31.1
+预览已最小化：已跳过显示刷新，识别和鼠标控制继续运行
+[STATUS] hand=NO  mode=NO HAND      cursor=(2034, 1549) L=0.00 R=0.00 fps=30.3
+[STATUS] hand=NO  mode=NO HAND      cursor=(1985, 1505) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1972, 1505) L=0.00 R=0.00 fps=25.5
+[STATUS] hand=NO  mode=NO HAND      cursor=(1972, 1507) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1980, 1523) L=0.00 R=0.00 fps=20.4
+[STATUS] hand=NO  mode=NO HAND      cursor=(1846, 1887) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1846, 1887) L=0.00 R=0.00 fps=25.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1846, 1745) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1828, 1745) L=0.00 R=0.00 fps=24.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1885, 1593) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1981, 1233) L=0.00 R=0.00 fps=23.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1893, 1886) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1866, 1892) L=0.00 R=0.00 fps=21.1
+[STATUS] hand=NO  mode=NO HAND      cursor=(1850, 1900) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1855, 1892) L=0.00 R=0.00 fps=24.9
+[STATUS] hand=NO  mode=NO HAND      cursor=(1890, 1783) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1909, 1746) L=0.00 R=0.00 fps=24.6
+[STATUS] hand=NO  mode=NO HAND      cursor=(1952, 1707) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1960, 1704) L=0.00 R=0.00 fps=21.2
+[STATUS] hand=NO  mode=NO HAND      cursor=(1941, 1581) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1937, 1554) L=0.00 R=0.00 fps=23.7
+[STATUS] hand=NO  mode=NO HAND      cursor=(1954, 1579) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1808, 1836) L=0.00 R=0.00 fps=23.2
+[STATUS] hand=NO  mode=NO HAND      cursor=(1403, 538) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1276, 546) L=0.00 R=0.00 fps=25.7
+[STATUS] hand=NO  mode=NO HAND      cursor=(1269, 442) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1226, 485) L=0.00 R=0.00 fps=23.9
+[STATUS] hand=NO  mode=NO HAND      cursor=(957, 1852) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(957, 1854) L=0.00 R=0.00 fps=24.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(961, 1871) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(961, 1873) L=0.00 R=0.00 fps=23.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(961, 1873) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(933, 1781) L=0.00 R=0.00 fps=25.5
+[STATUS] hand=NO  mode=NO HAND      cursor=(599, 1137) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(599, 1137) L=0.00 R=0.00 fps=24.5
+[STATUS] hand=NO  mode=NO HAND      cursor=(637, 1099) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(637, 1099) L=0.00 R=0.00 fps=28.1
+[STATUS] hand=NO  mode=NO HAND      cursor=(645, 1125) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(905, 1074) L=0.00 R=0.00 fps=23.1
+[STATUS] hand=NO  mode=NO HAND      cursor=(1106, 1310) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1102, 1306) L=0.00 R=0.00 fps=26.4
+[STATUS] hand=NO  mode=NO HAND      cursor=(1364, 364) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1364, 364) L=0.00 R=0.00 fps=22.4
+[STATUS] hand=NO  mode=NO HAND      cursor=(1525, 381) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1525, 381) L=0.00 R=0.00 fps=18.4
+[STATUS] hand=NO  mode=NO HAND      cursor=(1459, 460) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1459, 460) L=0.00 R=0.00 fps=23.7
+[STATUS] hand=NO  mode=NO HAND      cursor=(1039, 688) L=0.00 R=0.00 fps=19.8
+[STATUS] hand=NO  mode=NO HAND      cursor=(1037, 690) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1173, 1253) L=0.00 R=0.00 fps=23.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1173, 1253) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1173, 1211) L=0.00 R=0.00 fps=19.6
+[STATUS] hand=NO  mode=NO HAND      cursor=(1173, 1211) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1561, 1116) L=0.00 R=0.00 fps=19.3
+[STATUS] hand=NO  mode=NO HAND      cursor=(1557, 1110) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1545, 1007) L=0.00 R=0.00 fps=23.2
+[STATUS] hand=NO  mode=NO HAND      cursor=(1545, 1007) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1545, 1007) L=0.00 R=0.00 fps=25.1
+[STATUS] hand=NO  mode=NO HAND      cursor=(1545, 1007) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=YES mode=MOVE         cursor=(1545, 1007) L=0.64 R=0.91 fps=25.1
+[STATUS] hand=NO  mode=NO HAND      cursor=(1545, 1007) L=0.00 R=0.00 fps=1.0
+[CLICK] RIGHT at (1545, 1007)
+[STATUS] hand=YES mode=RIGHT PINCH  cursor=(1545, 1007) L=0.26 R=0.35 fps=30.5
+[STATUS] hand=NO  mode=NO HAND      cursor=(1545, 1007) L=0.00 R=0.00 fps=1.0
+[STATUS] hand=NO  mode=NO HAND      cursor=(1545, 1007) L=0.00 R=0.00 fps=1.0
+[CLICK] LEFT at (895, 64)
+[CLICK] LEFT at (2741, 59)
+[CLICK] LEFT at (2741, 15)
+[CLICK] RIGHT at (1454, 1470)
+
+===== 2026-12-04 13:07:10 =====
+摄像头 0 已打开：960x540
+屏幕分辨率：2880x1920
+[SELFTEST] before=Point(x=1252, y=412) target=(1272, 432) after=Point(x=1252, y=412)
+[SELFTEST] 警告：Windows 拒绝鼠标注入，光标不会移动
+
+============================================================
+手势虚拟鼠标已启动
+  食指指尖移动        -> 移动鼠标
+  拇指 + 食指捏合      -> 左键单击
+  拇指 + 中指捏合      -> 右键单击
+  食指 + 中指上下滑动  -> 滚轮（此时光标冻结）
+  q / Esc             -> 退出
+  紧急停止：把鼠标猛甩到屏幕左上角（PyAutoGUI FAILSAFE）
+  隐藏预览/后台运行：双击 run_hidden.bat
+  最小化/恢复摄像头预览：Ctrl+Alt+M
+  预览窗口鼠标穿透：可以直接点击窗口后面的应用
+============================================================
+提示：点击会发送到“鼠标指针所在的窗口”。测试时请先把指针
+      移出摄像头预览窗口，并指向开始菜单、记事本或文件图标。
+
+[!] 鼠标注入自检未通过：程序仍会尝试控制鼠标；
+    如果光标完全不动，请右键桌面快捷方式，选择“以管理员身份运行”。
+
+[INFO] 摄像头预览已开启鼠标穿透
+[CLICK] LEFT at (967, 592)
+[CLICK] LEFT at (1616, 1459)
+[CLICK] LEFT at (1584, 1521)
+[CLICK] LEFT at (1507, 1528)
+[CLICK] LEFT at (1560, 1524)
+[CLICK] LEFT at (1513, 1476)
+[CLICK] LEFT at (1559, 1305)
+[CLICK] LEFT at (1547, 1527)
+[CLICK] LEFT at (1640, 1323)
+[CLICK] LEFT at (1448, 1352)
+[CLICK] LEFT at (1261, 1563)
+[CLICK] LEFT at (840, 143)
+[CLICK] LEFT at (855, 1716)
+[CLICK] LEFT at (799, 1632)
+程序结束：窗口已关闭，共处理 1141 帧。
+
+===== 2026-12-04 13:10:17 =====
+摄像头 0 已打开：960x540
+屏幕分辨率：2880x1920
+[SELFTEST] before=Point(x=1460, y=767) target=(1480, 787) after=Point(x=1460, y=767)
+[SELFTEST] 警告：Windows 拒绝鼠标注入，光标不会移动
+
+============================================================
+手势虚拟鼠标已启动
+  食指指尖移动        -> 移动鼠标
+  拇指 + 食指捏合      -> 左键单击
+  拇指 + 中指捏合      -> 右键单击
+  食指 + 中指上下滑动  -> 滚轮（此时光标冻结）
+  q / Esc             -> 退出
+  紧急停止：把鼠标猛甩到屏幕左上角（PyAutoGUI FAILSAFE）
+  隐藏预览/后台运行：双击 run_hidden.bat
+  最小化/恢复摄像头预览：Ctrl+Alt+M
+  预览窗口鼠标穿透：可以直接点击窗口后面的应用
+============================================================
+提示：点击会发送到“鼠标指针所在的窗口”。测试时请先把指针
+      移出摄像头预览窗口，并指向开始菜单、记事本或文件图标。
+
+[!] 鼠标注入自检未通过：程序仍会尝试控制鼠标；
+    如果光标完全不动，请右键桌面快捷方式，选择“以管理员身份运行”。
+
+[INFO] 摄像头预览已开启鼠标穿透
+[CLICK] LEFT at (1519, 628)
+[CLICK] LEFT at (1464, 771)
+[CLICK] LEFT at (1413, 768)
+[CLICK] LEFT at (1746, 1829)
+[CLICK] LEFT at (1038, 1877)
+[CLICK] LEFT at (1340, 1452)
+[CLICK] LEFT at (1344, 1357)
+程序结束：窗口已关闭，共处理 1507 帧。
+
+===== 2026-12-04 13:15:02 =====
+摄像头 0 已打开：960x540
+屏幕分辨率：2880x1920
+[SELFTEST] before=Point(x=1238, y=430) target=(1258, 450) after=Point(x=1238, y=430)
+[SELFTEST] 警告：Windows 拒绝鼠标注入，光标不会移动
+
+============================================================
+手势虚拟鼠标已启动
+  食指指尖移动        -> 移动鼠标
+  拇指 + 食指捏合      -> 左键单击
+  拇指 + 中指捏合      -> 右键单击
+  食指 + 中指上下滑动  -> 滚轮（此时光标冻结）
+  q / Esc             -> 退出
+  紧急停止：把鼠标猛甩到屏幕左上角（PyAutoGUI FAILSAFE）
+  隐藏预览/后台运行：双击 run_hidden.bat
+  最小化/恢复摄像头预览：Ctrl+Alt+M
+  预览窗口鼠标穿透：可以直接点击窗口后面的应用
+============================================================
+提示：点击会发送到“鼠标指针所在的窗口”。测试时请先把指针
+      移出摄像头预览窗口，并指向开始菜单、记事本或文件图标。
+
+[!] 鼠标注入自检未通过：程序仍会尝试控制鼠标；
+    如果光标完全不动，请右键桌面快捷方式，选择“以管理员身份运行”。
+
+[INFO] 摄像头预览已开启鼠标穿透
+
+===== 2026-12-04 13:15:06 =====
+程序已经在运行，请不要重复启动。
+如果旧窗口关不掉：按 Ctrl+Alt+Q，或在任务管理器中结束 pythonw.exe。
+[CLICK] LEFT at (958, 1882) target='Shell_TrayWnd'
+[CLICK] LEFT at (947, 1856) target='Shell_TrayWnd'
+[CLICK] LEFT at (937, 1852) target='Shell_TrayWnd'
+[CLICK] LEFT at (1029, 1650) target='Program Manager'
+[CLICK] LEFT at (942, 1855) target='Shell_TrayWnd'
+[CLICK] LEFT at (1013, 1770) target='Program Manager'
+[CLICK] LEFT at (1466, 741) target='Program Manager'
+[CLICK] LEFT at (1450, 841) target='Program Manager'
+[CLICK] LEFT at (1447, 745) target='Program Manager'
+程序结束：窗口已关闭，共处理 1175 帧。
+
+===== 2026-12-04 13:18:10 =====
+摄像头 0 已打开：960x540
+屏幕分辨率：2880x1920
+[SELFTEST] 鼠标注入正常
+
+============================================================
+手势虚拟鼠标已启动
+  食指指尖移动        -> 移动鼠标
+  拇指 + 食指捏合      -> 左键单击
+  拇指 + 中指捏合      -> 右键单击
+  食指 + 中指上下滑动  -> 滚轮（此时光标冻结）
+  q / Esc             -> 退出
+  紧急停止：把鼠标猛甩到屏幕左上角（PyAutoGUI FAILSAFE）
+  隐藏预览/后台运行：双击 run_hidden.bat
+  最小化/恢复摄像头预览：Ctrl+Alt+M
+  预览窗口鼠标穿透：可以直接点击窗口后面的应用
+============================================================
+提示：点击会发送到“鼠标指针所在的窗口”。测试时请先把指针
+      移出摄像头预览窗口，并指向开始菜单、记事本或文件图标。
+
+[INFO] 摄像头预览已开启鼠标穿透
+[CLICK] LEFT at (1577, 1486) target='Program Manager'
+[CLICK] LEFT at (1627, 1279) target='Program Manager'
+[CLICK] LEFT at (1524, 1530) target='Program Manager'
+[CLICK] LEFT at (1566, 1511) target='Program Manager'
+[CLICK] LEFT at (934, 1869) target='Shell_TrayWnd'
+[CLICK] LEFT at (1700, 1737) target='开始'
+[CLICK] LEFT at (2448, 870) target='Program Manager'
+[CLICK] LEFT at (961, 1866) target='Shell_TrayWnd'
+[CLICK] LEFT at (2508, 1019) target='Program Manager'
+[CLICK] LEFT at (1535, 1464) target='Program Manager'
+[CLICK] LEFT at (1548, 1386) target='Program Manager'
+[CLICK] RIGHT at (1590, 1445) target='Program Manager'
+[CLICK] LEFT at (1794, 287) target='主机弹出窗口'
+[CLICK] LEFT at (1179, 80) target='手机连接'
+[CLICK] LEFT at (1566, 1422) target='Program Manager'
+[CLICK] RIGHT at (1599, 1449) target='Program Manager'
+[CLICK] LEFT at (1864, 190) target='主机弹出窗口'
+[CLICK] LEFT at (2007, 144) target='主机弹出窗口'
+[CLICK] LEFT at (2823, 27) target='python第四次实验.pdf'
+程序结束：窗口已关闭，共处理 2454 帧。
+
+===== 2026-12-06 16:16:44 =====
+摄像头 0 已打开：960x540
+屏幕分辨率：2880x1920
+[SELFTEST] before=Point(x=1238, y=407) target=(1258, 427) after=Point(x=1269, y=423)
+[SELFTEST] 警告：Windows 拒绝鼠标注入，光标不会移动
+
+============================================================
+手势虚拟鼠标已启动
+  食指指尖移动        -> 移动鼠标
+  拇指 + 食指捏合      -> 左键单击
+  拇指 + 中指捏合      -> 右键单击
+  食指 + 中指上下滑动  -> 滚轮（此时光标冻结）
+  q / Esc             -> 退出
+  紧急停止：把鼠标猛甩到屏幕左上角（PyAutoGUI FAILSAFE）
+  隐藏预览/后台运行：双击 run_hidden.bat
+  最小化/恢复摄像头预览：Ctrl+Alt+M
+  预览窗口鼠标穿透：可以直接点击窗口后面的应用
+============================================================
+提示：点击会发送到“鼠标指针所在的窗口”。测试时请先把指针
+      移出摄像头预览窗口，并指向开始菜单、记事本或文件图标。
+
+[!] 鼠标注入自检未通过：程序仍会尝试控制鼠标；
+    如果光标完全不动，请右键桌面快捷方式，选择“以管理员身份运行”。
+
+[INFO] 摄像头预览已开启鼠标穿透
+程序结束：窗口已关闭，共处理 289 帧。
+
+===== 2026-12-06 16:17:11 =====
+摄像头 0 已打开：960x540
+屏幕分辨率：2880x1920
+[SELFTEST] before=Point(x=1333, y=515) target=(1353, 535) after=Point(x=1409, y=409)
+[SELFTEST] 警告：Windows 拒绝鼠标注入，光标不会移动
+
+============================================================
+手势虚拟鼠标已启动
+  食指指尖移动        -> 移动鼠标
+  拇指 + 食指捏合      -> 左键单击
+  拇指 + 中指捏合      -> 右键单击
+  食指 + 中指上下滑动  -> 滚轮（此时光标冻结）
+  q / Esc             -> 退出
+  紧急停止：把鼠标猛甩到屏幕左上角（PyAutoGUI FAILSAFE）
+  隐藏预览/后台运行：双击 run_hidden.bat
+  最小化/恢复摄像头预览：Ctrl+Alt+M
+  预览窗口鼠标穿透：可以直接点击窗口后面的应用
+============================================================
+提示：点击会发送到“鼠标指针所在的窗口”。测试时请先把指针
+      移出摄像头预览窗口，并指向开始菜单、记事本或文件图标。
+
+[!] 鼠标注入自检未通过：程序仍会尝试控制鼠标；
+    如果光标完全不动，请右键桌面快捷方式，选择“以管理员身份运行”。
+
+[INFO] 摄像头预览已开启鼠标穿透
+[CLICK] LEFT at (1593, 1469) target='Program Manager'
+[CLICK] LEFT at (1572, 1418) target='Program Manager'
+[CLICK] LEFT at (1550, 1414) target='Program Manager'
+[CLICK] LEFT at (1554, 1454) target='Program Manager'
+[CLICK] LEFT at (1560, 1609) target='Program Manager'
+[CLICK] LEFT at (1133, 269) target='Program Manager'
+[CLICK] LEFT at (1106, 308) target='Program Manager'
+[CLICK] LEFT at (816, 1629) target='Program Manager'
+程序结束：窗口已关闭，共处理 1450 帧。
+
+===== 2026-12-06 16:18:17 =====
+摄像头 0 已打开：960x540
+屏幕分辨率：2880x1920
+[SELFTEST] before=Point(x=1619, y=1458) target=(1639, 1478) after=Point(x=1643, y=1552)
+[SELFTEST] 警告：Windows 拒绝鼠标注入，光标不会移动
+
+============================================================
+手势虚拟鼠标已启动
+  食指指尖移动        -> 移动鼠标
+  拇指 + 食指捏合      -> 左键单击
+  拇指 + 中指捏合      -> 右键单击
+  食指 + 中指上下滑动  -> 滚轮（此时光标冻结）
+  q / Esc             -> 退出
+  紧急停止：把鼠标猛甩到屏幕左上角（PyAutoGUI FAILSAFE）
+  隐藏预览/后台运行：双击 run_hidden.bat
+  最小化/恢复摄像头预览：Ctrl+Alt+M
+  预览窗口鼠标穿透：可以直接点击窗口后面的应用
+============================================================
+提示：点击会发送到“鼠标指针所在的窗口”。测试时请先把指针
+      移出摄像头预览窗口，并指向开始菜单、记事本或文件图标。
+
+[!] 鼠标注入自检未通过：程序仍会尝试控制鼠标；
+    如果光标完全不动，请右键桌面快捷方式，选择“以管理员身份运行”。
+
+[INFO] 摄像头预览已开启鼠标穿透
+[CLICK] LEFT at (1423, 1404) target='Program Manager'
+[CLICK] LEFT at (808, 1654) target='Program Manager'
+[CLICK] LEFT at (2136, 1733) target='Program Manager'
+[CLICK] LEFT at (1704, 1826) target='Shell_TrayWnd'
+[CLICK] LEFT at (2780, 57) target='main.py – main.py'
+[CLICK] LEFT at (1790, 789) target='确认退出'
+[CLICK] LEFT at (2612, 143) target='main.py – main.py'
+[CLICK] LEFT at (2621, 164) target='main.py – main.py'
+[CLICK] LEFT at (2608, 78) target='main.py – main.py'
+[CLICK] LEFT at (830, 1648) target='Program Manager'
+[CLICK] LEFT at (1032, 1293) target='Program Manager'
+[CLICK] LEFT at (800, 1662) target='Program Manager'
+[CLICK] LEFT at (1596, 1907) target='Shell_TrayWnd'
+[CLICK] LEFT at (1579, 1916) target='Shell_TrayWnd'
+[CLICK] LEFT at (1579, 1916) target='Shell_TrayWnd'
+[CLICK] LEFT at (1046, 1756) target='Program Manager'
+[CLICK] LEFT at (700, 1896) target='Shell_TrayWnd'
+[CLICK] RIGHT at (994, 1914) target='Shell_TrayWnd'
+[CLICK] LEFT at (1070, 1907) target='Shell_TrayWnd'
+[CLICK] LEFT at (2502, 149) target='Python手势控制虚拟鼠标 — DeepSeek Harness'
+[CLICK] LEFT at (2443, 383) target='电脑管家'
+[CLICK] LEFT at (2442, 376) target='电脑管家'
+[CLICK] LEFT at (2400, 303) target='电脑管家'
+[CLICK] RIGHT at (1549, 1371) target='Program Manager'
+[CLICK] LEFT at (2146, 844) target='Program Manager'
+[CLICK] RIGHT at (1578, 1417) target='Program Manager'
+[CLICK] LEFT at (2372, 735) target='Program Manager'
+[CLICK] LEFT at (510, 1746) target='Program Manager'
+[CLICK] LEFT at (962, 1886) target='Shell_TrayWnd'
+[CLICK] LEFT at (2606, 254) target='Microsoft Store'
+[CLICK] LEFT at (1581, 1873) target='Shell_TrayWnd'
+[CLICK] LEFT at (2473, 197) target='Python手势控制虚拟鼠标 — DeepSeek Harness'
+[CLICK] LEFT at (2477, 115) target='Python手势控制虚拟鼠标 — DeepSeek Harness'
+程序结束：窗口已关闭，共处理 2905 帧。
+
+===== 2026-12-06 16:22:43 =====
+摄像头 0 已打开：960x540
+屏幕分辨率：2880x1920
+[SELFTEST] before=Point(x=1672, y=1603) target=(1692, 1623) after=Point(x=1672, y=1613)
+[SELFTEST] 警告：Windows 拒绝鼠标注入，光标不会移动
+
+============================================================
+手势虚拟鼠标已启动
+  食指指尖移动        -> 移动鼠标
+  拇指 + 食指捏合      -> 左键单击
+  拇指 + 中指捏合      -> 右键单击
+  食指 + 中指上下滑动  -> 滚轮（此时光标冻结）
+  q / Esc             -> 退出
+  紧急停止：把鼠标猛甩到屏幕左上角（PyAutoGUI FAILSAFE）
+  隐藏预览/后台运行：双击 run_hidden.bat
+  最小化/恢复摄像头预览：Ctrl+Alt+M
+  预览窗口鼠标穿透：可以直接点击窗口后面的应用
+============================================================
+提示：点击会发送到“鼠标指针所在的窗口”。测试时请先把指针
+      移出摄像头预览窗口，并指向开始菜单、记事本或文件图标。
+
+[!] 鼠标注入自检未通过：程序仍会尝试控制鼠标；
+    如果光标完全不动，请右键桌面快捷方式，选择“以管理员身份运行”。
+
+[INFO] 摄像头预览已开启鼠标穿透
+[CLICK] LEFT at (1362, 952) target='Program Manager'
+[CLICK] RIGHT at (1472, 1604) target='Program Manager'
+[CLICK] LEFT at (1576, 1870) target='Shell_TrayWnd'
+[CLICK] LEFT at (2402, 706) target='Program Manager'
+[CLICK] RIGHT at (246, 669) target='Program Manager'
+[CLICK] LEFT at (1237, 256) target='Program Manager'
+程序结束：窗口已关闭，共处理 965 帧。
